@@ -24,10 +24,9 @@ ref:https://zhuanlan.zhihu.com/p/454597068
 
 #  🙋 Hello
 
-<div align="center">
+<div align="left">
 
-<table style="width:100%">
-<tr><td>
+<div>
 
 ### 🤺 About Me
 
@@ -37,10 +36,10 @@ ref:https://zhuanlan.zhihu.com/p/454597068
 <p>&emsp;&emsp;热爱计算机科学和 IT 互联网事业，立志能成为一名优秀的开发者。</p>
 <p>&emsp;&emsp;认清生活真相之后依然热爱它、追逐它，认真享受不一样的每一天。</p>
 
-</td></tr>
+</div>
 
+</div>
 
-</table>
 
 <div style="display:flex">
 
